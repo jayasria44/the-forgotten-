@@ -1,0 +1,6 @@
+{
+  "name": "The Forgotten Kingdom",
+  "description": "A complete 2D fantasy adventure game built for Microsoft MakeCode Arcade Python with an interactive browser playable preview and full main.py source.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
